@@ -1,0 +1,6 @@
+{
+  "name": "TeamaxAI",
+  "description": "Digital technology and AI automation agency building high-performance websites, SEO growth systems, custom software, and AI-powered CRM solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
